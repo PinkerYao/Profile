@@ -13,17 +13,15 @@
 
 <h2>Profile</h2>
 
-I am a PhD candidate and Research Associate at the News and Media Research Centre, University of Canberra. My research examines how multicultural and multilingual communities navigate complex news environments and how news use and trust shape belonging, settlement, civic participation and social cohesion.
+<p>I am a PhD candidate and Research Associate at the News and Media Research Centre, University of Canberra. I study how migrants in Australia decide which news to trust and how their news use relates to belonging and civic participation.</p>
 
-My doctoral research focuses on trust across the multiple news systems used by multicultural Australians. My wider research encompasses journalism, communication infrastructure, multicultural communication, media trust and multicultural audiences.
-
-Before entering academia, I worked as a broadcast journalist at Beijing Television. My combined experience in journalism, multilingual research, university teaching and professional translation informs an interdisciplinary research program focused on news, trust and communication in culturally diverse societies.
+<p>Before entering academia, I worked as a broadcast journalist at Beijing Television. That experience informs my research on journalism and multilingual audiences.</p>
 
 </div>
 
-## Connect with me
+## Contact
 
-Pinker.Yao@canberra.edu.au
+[Pinker.Yao@canberra.edu.au](mailto:Pinker.Yao@canberra.edu.au)
 
 ## Research Expertise and Methods
 
@@ -42,22 +40,18 @@ Pinker.Yao@canberra.edu.au
 - Fluent in English and Mandarin Chinese
 
 ## Education
-- PhD, Communication | University of Canberra (_February 2022–present; expected submission early 2027_)
-- Master of Communication | University of Canberra (_December 2020_)
-- Bachelor of Broadcasting and Hosting | Tianjin Normal University (_June 2016_)
+
+- **PhD, Communication**, University of Canberra (February 2022–present, expected submission early 2027)
+- **Master of Communication**, University of Canberra (December 2020)
+- **Bachelor of Broadcasting and Hosting**, Tianjin Normal University (June 2016)
 
 ## PhD Research
 
 ### Trust in News and Multicultural Social Cohesion
 
-My doctoral research examines how multicultural Australians navigate and evaluate English-language Australian news, community-language news and news from their countries or regions of origin. It investigates how trust develops across these overlapping news systems and how news use connects with settlement, belonging, political efficacy and civic participation. By moving beyond the assumption that audiences inhabit a single national media system, the project develops a more culturally responsive account of news trust and communication infrastructure in multicultural Australia.
+My PhD examines how migrants in Australia use and evaluate news across four domains: English-language Australian news, non-English-language news from Australian outlets, news produced by migrant communities in Australia, and news from participants’ countries or regions of origin. Drawing on a survey of 231 participants and 19 in-depth interviews, I examine how news use and trust relate to belonging and civic participation.
 
-The project draws on:
-
-- An original survey of 231 participants from multicultural communities in Australia.
-- Nineteen in-depth interviews with participants from diverse cultural and migration backgrounds.
-- Communication infrastructure theory, uses and gratifications, and acculturation theory.
-- Integrated quantitative and qualitative analysis.
+The study also considers settlement and political efficacy. I draw on communication infrastructure theory, uses and gratifications, and acculturation theory to interpret the survey and interview findings.
 
 ## Research Projects
 ### Digital News Report: Australia
@@ -71,7 +65,7 @@ The *Digital News Report* is an annual international research program led by the
 - Created and maintained a guidebook documenting annual changes to the international survey methodology and dataset.
 
 
-![DNR](assets/digital-news-report-australia-2024-link-in-comments-v0-nzjc6o9yx37d1.webp)
+![Digital News Report: Australia 2024](assets/digital-news-report-australia-2024-link-in-comments-v0-nzjc6o9yx37d1.webp)
 
 ### The Rise of Mistrust: Digital platforms and trust in news media
 [Project website](https://www.canberra.edu.au/uc-research/faculty-research-centres/nmrc/major-projects/the-rise-of-mistrust)
@@ -94,7 +88,7 @@ Funded by the Australian Research Council through Discovery Project DP210100157 
 
 [Visit the Journalistic Role Performance Project website](https://www.journalisticperformance.org/)
 
-**Researcher, Australian team | January 2026–present**
+**Researcher, Australian team (January 2026–present)**
 
 The Journalistic Role Performance Project is a large-scale international collaboration hosted by the Pontificia Universidad Católica de Valparaíso, with participating teams supported by national research councils, universities and local organisations. Building on comparative research across 37 countries in its previous wave, the third wave (2025–2029) examines how professional journalistic roles are reflected in current-affairs news across television, radio, print and online platforms in diverse media systems.
 
@@ -105,28 +99,26 @@ The Journalistic Role Performance Project is a large-scale international collabo
 ### Who Produces the News? – News in Asia
 [Publication](https://www.publicmediaalliance.org/publications/news-in-asia/)
 
-This research formed part of *News in Asia*, a region-wide report produced through the Judith Neilson Institute for Journalism and Ideas’ Asian Stories project. The wider initiative brought together researchers and journalism experts to examine news production, consumption, media freedom, digital transformation and public diplomacy across one of the world’s most diverse media regions. I contributed to the project’s comparative mapping of news production by developing evidence on China and Taiwan.
+This research formed part of *News in Asia*, a region-wide report produced through the Judith Neilson Institute for Journalism and Ideas’ Asian Stories project. The wider initiative brought together researchers and journalism experts to examine news production, consumption, media freedom, digital transformation and public diplomacy across one of the world’s most diverse media regions. I researched news production in China and Taiwan and wrote a report on each media environment.
 
 - Collected more than 200 data points concerning media outlets in China and Taiwan from government documentation, statistical reports, media releases and other online sources.
 - Analysed the evidence and contributed to overall reporting on the two media environments.
 - Reviewed sources and data to ensure authenticity and accuracy and translated Chinese-language sources into English.
-- Generated two detailed reports about the media environments in China and Taiwan.
 
-![Aisan Study](assets/NIA-title-globe-FB-1.jpg)
+![News in Asia report](assets/NIA-title-globe-FB-1.jpg)
  
 ## Publications
 
 ### Peer-reviewed journal articles
 
-- Fisher, C., Park, S., McGuinness, K., Fulton, J., & **Yao, S.** (2024). [“I don’t understand it”: Australians’ low interest in politics and political news](https://ijoc.org/index.php/ijoc/article/view/22521). *International Journal of Communication, 18*, 3836–3854.
 - Park, S., Fisher, C., Tandoc, E., Dulleck, U., **Yao, S. P.**, & Lukamto, W. (2025). [The relationship between news trust, mistrust and audience disengagement](https://doi.org/10.1177/14648849241299775). *Journalism, 26*(11), 2285–2304.
 - Park, S., Fisher, C., Fletcher, R., Tandoc, E., Dulleck, U., Fulton, J., Stepnik, A., & **Yao, S. P.** (2025). [Exploring responses to mainstream news among heavy and non-news users: From high-effort pragmatic scepticism to low-effort cynical disengagement](https://doi.org/10.1177/14614448241234916). *New Media & Society, 27*(7), 4143–4163.
+- Fisher, C., Park, S., McGuinness, K., Fulton, J., & **Yao, S.** (2024). [“I don’t understand it”: Australians’ low interest in politics and political news](https://ijoc.org/index.php/ijoc/article/view/22521). *International Journal of Communication, 18*, 3836–3854.
 
 ### Research and policy reports
 
 - O’Neil, M., & Ross, A. (2026). [*UCMETHOD handbook: Four lessons to counter misinformation*](https://apo.org.au/node/336510).  
   **Chapter contributor:** Pinker Yao.
-
 - Park, S., Fulton, J., Fujita, M., McGuinness, K., Nolan, D. J., Lee, J. Y., Bianchi-Howden, S., Atkinson, S., **Yao, S. P.**, & Kim, W.-K. C. (2026). [*Synthesis and Priorities—News Futures: Media Policy Roundtable 2026*](https://doi.org/10.60836/db83-vn82). University of Canberra.
 - Park, S., McGuinness, K., Fisher, C., Lee, J., McCallum, K., Cai, X., Chatskin, M., Mardjianto, L., & **Yao, P.** (2024). [*Digital News Report: Australia 2024*](https://apo.org.au/sites/default/files/resource-files/2024-06/apo-nid326816_4.pdf). News and Media Research Centre, University of Canberra.
 - Park, S., McGuinness, K., Fisher, C., Lee, J., McCallum, K., Cai, X., Chatskin, M., Mardjianto, L., & **Yao, P.** (2023). [*Digital News Report: Australia 2023*](https://apo.org.au/sites/default/files/resource-files/2023-06/apo-nid322606_1.pdf). News and Media Research Centre, University of Canberra.
@@ -138,7 +130,7 @@ This research formed part of *News in Asia*, a region-wide report produced throu
 
 - Cai, X., & **Yao, S. P.** “Framing and Rhetoric in Diasporic Media Coverage of Australia’s 2025 Federal Election.” Paper accepted for presentation at the 76th Annual Conference of the International Communication Association.
 - **Yao, S. P.** “Multicultural Australian Audiences: Which News to Trust, and Where to Belong?” Paper presented at the ICA 2026 preconference, *Practicing Trust: Media, Machines and Methods*.
-- **Panel organiser and panellist.** Organised the panel “Storytelling at the Margins: Community Engagement, Access, and Building Trust in Times of Disruption” and presented the paper “Trust Beyond a Single News System: Communication Infrastructures and Belonging Among Multicultural Australians.” AANZCA Annual Conference, Perth.
+- **Panel organiser and panellist.** “Storytelling at the Margins: Community Engagement, Access, and Building Trust in Times of Disruption.” Presented the paper “Trust Beyond a Single News System: Communication Infrastructures and Belonging Among Multicultural Australians.” AANZCA Annual Conference, Perth.
 - **Individual paper.** Yao, S. P. “From Information to Participation: News, Settlement and Multicultural Social Cohesion in Australia.” AANZCA Annual Conference, Perth.
 
 ### 2025
@@ -159,25 +151,25 @@ This research formed part of *News in Asia*, a region-wide report produced throu
 
 ## Teaching and Research Mentoring
 
-I teach and convene units across media, communication, marketing, audience research and industry-engaged learning at the University of Canberra. My teaching connects research evidence with authentic communication problems, guiding students from problem definition and audience or stakeholder analysis through to strategy, implementation and evaluation. Across coursework and industry projects, I use staged feedback and project mentoring to support students in developing their own intellectual and professional agendas.
+I teach and convene units across media, communication, marketing, audience research and industry-engaged learning at the University of Canberra. My teaching connects research evidence with authentic communication problems, guiding students from problem definition and audience or stakeholder analysis through to strategy, implementation and evaluation. Across coursework and industry projects, I use staged feedback and project mentoring to help students turn a research question or client brief into a project they can carry out and evaluate.
 
 ### Unit convening and teaching
 
 #### Communication Workplace Learning (11635), University of Canberra
 
-**Unit Convenor, 2025–present, including Semester 2, 2026.**
+**Unit Convenor, 2025–present, including Semester 2, 2026**
 
-This industry-collaborative unit brings student teams together with external partners to address authentic organisational and communication challenges. I coordinate engagement between students and industry stakeholders and guide teams through project scoping, stakeholder analysis, evidence collection, strategy development, review and the presentation of an implementable plan. The role combines unit leadership with sustained project mentoring, including iterative feedback on proposals, engagement plans and professional deliverables.
+In this unit, student teams work with industry partners on communication problems identified by the partner organisation. I coordinate engagement between students and industry stakeholders and guide teams through project scoping, stakeholder analysis, evidence collection, strategy development, review and the presentation of an implementable plan. The role combines unit leadership with sustained project mentoring, including iterative feedback on proposals, engagement plans and professional deliverables.
 
 #### Managing Marketing Communication Practice (11641), University of Canberra
 
-**Unit Convenor, Semester 2, 2024 and Semester 2, 2026.**
+**Unit Convenor, Semester 2, 2024 and Semester 2, 2026**
 
 This unit focuses on communication management within organisational structures and processes of change. Drawing on leadership theory and stakeholder analysis, I guide students to diagnose communication challenges, identify the needs and influence of internal and external stakeholders, and develop evidence-based communication and engagement plans that can be applied within changing organisations.
 
 #### Digital Marketing (11424), Canberra Business School, University of Canberra
 
-**Sessional Tutor, Semester 2, 2025. Unit Convenor, Semester 2, 2026.**
+**Sessional Tutor, Semester 2, 2025. Unit Convenor, Semester 2, 2026**
 
 This unit examines digital strategy, audience acquisition and behaviour, content development, platform selection and performance measurement. I lead the teaching and assessment design, using applied business cases to connect digital funnels and the acquisition–behaviour–conversion framework with relevant performance indicators and campaign decisions.
 
@@ -187,7 +179,7 @@ This unit examines digital strategy, audience acquisition and behaviour, content
 
 I contributed to the design of a new postgraduate unit focused on defining audience problems, evaluating qualitative and quantitative methods, integrating evidence and translating audience insight into strategy, key performance indicators and ethical professional recommendations.
 
-#### Managing Brand (11097), University of Canberra
+#### Managing Brands (11097), University of Canberra
 
 **Sessional Tutor, four teaching periods across 2023–2025, including Winter Semester**
 
@@ -195,13 +187,13 @@ Facilitated case-based learning on brand identity, positioning, stakeholder mean
 
 #### Negotiation and Sales Management (11332), University of Canberra
 
-**Unit Convener**
+**Unit Convenor**
 
 I convene this unit’s teaching and assessment in negotiation preparation, sales management and client relationships. Through practical scenarios and structured discussion, I guide students to connect negotiation and sales concepts with professional decision-making, stakeholder communication and relationship development.
 
 #### University of Canberra Global Learning Program, Hubei University
 
-Taught at Hubei University in Wuhan in November 2026.
+**November 2026, Wuhan.** I taught in the Global Learning Program.
 
 In earlier semesters, I convened and taught the following units at Hubei University:
 
@@ -229,7 +221,9 @@ In earlier semesters, I convened and taught the following units at Hubei Univers
 
 ## Academic Leadership and Service
 
-- **International student outreach, Wuhan, May and November 2026.** Represented the University of Canberra at student recruitment events organised by UC Global Engagement at Hubei University. Spoke with first-year students about the joint program and answered their questions about studying at UC.
+### International student outreach
+
+In May and November 2026, I represented the University of Canberra at student recruitment events organised by UC Global Engagement at Hubei University in Wuhan. I spoke with first-year students about the joint program and answered their questions about studying at UC.
 
 ### HDR Representative, News and Media Research Centre, University of Canberra
 
@@ -242,7 +236,7 @@ In earlier semesters, I convened and taught the following units at Hubei Univers
 
 - Participant and presenter, ICA 2026 preconference, “Practicing Trust: Media, Machines and Methods.”
 - Contributed to organising the News Futures: Media Policy Roundtable 2026 discussion and supporting the exchange among researchers, policymakers and media-sector participants that informed the roundtable report.
-- Panel convenor and proposer, “Storytelling at the Margins: Community Engagement, Access, and Building Trust in Times of Disruption,” AANZCA 2026.
+- Proposed and convened a panel on storytelling with marginalised communities at AANZCA 2026.
 - Contribute to national and international research exchange through conference presentations, panel development, peer review and research-event organisation.
 
 ### Peer review
