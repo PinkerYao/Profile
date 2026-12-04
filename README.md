@@ -124,7 +124,8 @@ This research formed part of *News in Asia*, a region-wide report produced throu
 
 ### Research and policy reports
 
-- O’Neil, M., Cai, X., Fujita, M., Webb, A., & **Yao, P.** (2026). “Defensive, Offensive and Inclusive Information Resilience.” Contribution to the [*UCMETHOD Handbook: Four Lessons to Counter Misinformation*](https://apo.org.au/node/336510), by Mathieu O’Neil and Andrew Ross.
+- O’Neil, M., & Ross, A. (2026). [*UCMETHOD handbook: Four lessons to counter misinformation*](https://apo.org.au/node/336510).  
+  **Chapter contributor:** Pinker Yao.
 
 - Park, S., Fulton, J., Fujita, M., McGuinness, K., Nolan, D. J., Lee, J. Y., Bianchi-Howden, S., Atkinson, S., **Yao, S. P.**, & Kim, W.-K. C. (2026). [*Synthesis and Priorities—News Futures: Media Policy Roundtable 2026*](https://doi.org/10.60836/db83-vn82). University of Canberra.
 - Park, S., McGuinness, K., Fisher, C., Lee, J., McCallum, K., Cai, X., Chatskin, M., Mardjianto, L., & **Yao, P.** (2024). [*Digital News Report: Australia 2024*](https://apo.org.au/sites/default/files/resource-files/2024-06/apo-nid326816_4.pdf). News and Media Research Centre, University of Canberra.
@@ -137,8 +138,8 @@ This research formed part of *News in Asia*, a region-wide report produced throu
 
 - Cai, X., & **Yao, S. P.** “Framing and Rhetoric in Diasporic Media Coverage of Australia’s 2025 Federal Election.” Paper accepted for presentation at the 76th Annual Conference of the International Communication Association.
 - **Yao, S. P.** “Multicultural Australian Audiences: Which News to Trust, and Where to Belong?” Paper presented at the ICA 2026 preconference, *Practicing Trust: Media, Machines and Methods*.
-- **Panel organiser and panellist.** “Storytelling at the Margins: Community Engagement, Access, and Building Trust in Times of Disruption.” I convened this panel and presented alongside Susan Atkinson, Ashleigh Haw and Yvonne Huang at the 2026 AANZCA Annual Conference in Perth.
-- **Individual paper.** Yao, S. P. “From Information to Participation: News, Settlement and Multicultural Social Cohesion in Australia.” Presented at the 2026 AANZCA Annual Conference in Perth.
+- **Panel organiser and panellist.** Organised the panel “Storytelling at the Margins: Community Engagement, Access, and Building Trust in Times of Disruption” and presented the paper “Trust Beyond a Single News System: Communication Infrastructures and Belonging Among Multicultural Australians.” AANZCA Annual Conference, Perth.
+- **Individual paper.** Yao, S. P. “From Information to Participation: News, Settlement and Multicultural Social Cohesion in Australia.” AANZCA Annual Conference, Perth.
 
 ### 2025
 
@@ -162,23 +163,21 @@ I teach and convene units across media, communication, marketing, audience resea
 
 ### Unit convening and teaching
 
-In Semester 2, 2026, I convened three postgraduate units at the University of Canberra: **Managing Marketing Communication Practice** (11641), **Communication Workplace Learning** (11635) and **Digital Marketing** (11424).
-
 #### Communication Workplace Learning (11635), University of Canberra
 
-**Unit Convener, 2025–present**
+**Unit Convenor, 2025–present, including Semester 2, 2026.**
 
 This industry-collaborative unit brings student teams together with external partners to address authentic organisational and communication challenges. I coordinate engagement between students and industry stakeholders and guide teams through project scoping, stakeholder analysis, evidence collection, strategy development, review and the presentation of an implementable plan. The role combines unit leadership with sustained project mentoring, including iterative feedback on proposals, engagement plans and professional deliverables.
 
 #### Managing Marketing Communication Practice (11641), University of Canberra
 
-**Unit Convener, Semester 2, 2024 and Semester 2, 2026**
+**Unit Convenor, Semester 2, 2024 and Semester 2, 2026.**
 
 This unit focuses on communication management within organisational structures and processes of change. Drawing on leadership theory and stakeholder analysis, I guide students to diagnose communication challenges, identify the needs and influence of internal and external stakeholders, and develop evidence-based communication and engagement plans that can be applied within changing organisations.
 
 #### Digital Marketing (11424), Canberra Business School, University of Canberra
 
-**Sessional Tutor, Semester 2, 2025; Unit Convener, Semester 2, 2026**
+**Sessional Tutor, Semester 2, 2025. Unit Convenor, Semester 2, 2026.**
 
 This unit examines digital strategy, audience acquisition and behaviour, content development, platform selection and performance measurement. I lead the teaching and assessment design, using applied business cases to connect digital funnels and the acquisition–behaviour–conversion framework with relevant performance indicators and campaign decisions.
 
@@ -202,7 +201,7 @@ I convene this unit’s teaching and assessment in negotiation preparation, sale
 
 #### University of Canberra Global Learning Program, Hubei University
 
-In November 2026, I taught at Hubei University in Wuhan as part of UC’s Global Learning Program. I also represented UC at a student recruitment event organised by UC Global Engagement, where I spoke with first-year students about study opportunities at Canberra and answered questions about the joint program.
+Taught at Hubei University in Wuhan in November 2026.
 
 In earlier semesters, I convened and taught the following units at Hubei University:
 
@@ -229,6 +228,8 @@ In earlier semesters, I convened and taught the following units at Hubei Univers
 - **Private Tutor, Chinese Proficiency Test (HSK)**, Canberra/online, April 2019–January 2022.
 
 ## Academic Leadership and Service
+
+- **International student outreach, Wuhan, May and November 2026.** Represented the University of Canberra at student recruitment events organised by UC Global Engagement at Hubei University. Spoke with first-year students about the joint program and answered their questions about studying at UC.
 
 ### HDR Representative, News and Media Research Centre, University of Canberra
 
